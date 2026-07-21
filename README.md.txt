@@ -1,14 +1,13 @@
- CGPA Calculator
+Login & Registration System
 
  Description
-This C++ program calculates the CGPA by taking grades and credit hours as input from the user.
+A simple C++ program that allows users to register and log in using file handling.
 
-Features
-- Enter number of courses
-- Enter grades
-- Enter credit hours
-- Calculate CGPA
-- Display final result
+ Features
+- User Registration
+- User Login
+- Duplicate Username Check
+- Data Stored in File
 
  Language
 C++
