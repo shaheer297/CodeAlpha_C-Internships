@@ -1,13 +1,13 @@
-Login & Registration System
+Banking System
 
  Description
-A simple C++ program that allows users to register and log in using file handling.
+A simple C++ banking application developed for learning file handling and basic banking operations.
 
  Features
-- User Registration
-- User Login
-- Duplicate Username Check
-- Data Stored in File
+- Deposit Money
+- Withdraw Money
+- Check Balance
+- View Transaction History
 
- Language
+Language
 C++
